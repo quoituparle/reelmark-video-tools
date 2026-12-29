@@ -1,0 +1,4 @@
+Tape ID,MP4 file,Start (hh:mm:ss),End (hh:mm:ss),Scene,Date as seen,Recording date (YYYY-MM-DD),Evidence,Review status,Notes
+A01,Tape-01.mp4,00:00:12,00:01:35,Lighthouse on a rocky shore,DEC 25 1994,1994-12-25,On-screen stamp and tape sleeve,Confirmed,Example only
+A01,Tape-01.mp4,00:01:35,00:04:20,Blue car beside the lake,05/08/1995,,On-screen stamp,Check date order,May or August
+A02,Tape-02.mp4,00:07:04,,Birthday cake with blue candles,,,No date visible,Unknown,Check next scene
